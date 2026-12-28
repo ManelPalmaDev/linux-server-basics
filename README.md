@@ -55,19 +55,19 @@ The server was successfully configured with basic user management, file permissi
 The following screenshots document the main configuration steps:
 
 ### 1. User and Group Creation
-![User and group creation](Screenshots/Create_user&groups.png)
+![User and group creation](Screenshots/1_Create_user&groups.png)
 
 ### 2. File Permissions
-![File permissions](Screenshots/FilePermissions.png)
+![File permissions](Screenshots/2_FilePermissions.png)
 
 ### 3. SSH Service Installation & Status
-![SSH service installation and status](Screenshots/SSH%20install.png)
+![SSH service installation and status](Screenshots/3_SSH_install.png)
 
 ### 4. Successful SSH Connection
-![Successful SSH connection](Screenshots/SSH%20Connect.png)
+![Successful SSH connection](Screenshots/4_SSH_Connect.png)
 
 ### 5. UFW Status
-![UFW firewall status](Screenshots/UFW%20Status.png)
+![UFW firewall status](Screenshots/5_UFW_Status.png)
 
 ## What I Learned
 
